@@ -1,0 +1,5 @@
+const r=document.documentElement;let t;try{t=localStorage.getItem('srm-theme')}catch(e){}r.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+addEventListener('DOMContentLoaded',()=>{document.getElementById('theme').onclick=()=>{const n=r.dataset.theme==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('srm-theme',n)}catch(e){}};
+const q=document.getElementById('q');if(!q)return;let cat=location.hash.slice(1)||'all';const bs=[...document.querySelectorAll('[data-f]')];
+function run(){if(!bs.some(b=>b.dataset.f===cat))cat='all';let n=0;document.querySelectorAll('.card').forEach(c=>{const ok=(cat==='all'||c.dataset.c===cat)&&c.textContent.toLowerCase().includes(q.value.toLowerCase());c.hidden=!ok;n+=ok});document.getElementById('count').textContent=n+' certificates';bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===cat))}
+bs.forEach(b=>b.onclick=()=>{cat=b.dataset.f;history.replaceState(null,'','#'+cat);run()});q.oninput=run;addEventListener('hashchange',()=>{cat=location.hash.slice(1);run()});run()});
