@@ -4,7 +4,7 @@ Md. Sami Miah's portfolio built with HTML5, CSS3 and vanilla JavaScript. The who
 
 > Status: code-checked with a Node/jsdom smoke test (all routes render, filters, theme toggle, menu and form validation respond). It has **not** been deployed or tested in real browsers, on real devices or with Lighthouse. Do those checks yourself using the checklist below.
 
-## Files -
+## Files 
 
 | File | Purpose |
 |---|---|
