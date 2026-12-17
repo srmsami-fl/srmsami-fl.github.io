@@ -2,7 +2,7 @@
 
 Md. Sami Miah's portfolio built with HTML5, CSS3 and vanilla JavaScript. The whole site lives in `index.html`; a hash router provides eight views (`#home`, `#about`, `#services`, `#portfolio`, `#case-studies`, `#testimonials`, `#skills`, `#contact`) plus `#services/<id>`, `#case-studies/<id>`, `#contact/<service-id>` and a 404 view.
 
-> Status: code-checked with a Node/jsdom smoke test (all routes render, filters, theme toggle, menu and form validation respond). It has **not** been deployed or tested in real browsers, on real devices or with Lighthouse. Do those checks yourself using the checklist below. 123456
+> Status: code-checked with a Node/jsdom smoke test (all routes render, filters, theme toggle, menu and form validation respond). It has **not** been deployed or tested in real browsers, on real devices or with Lighthouse. Do those checks yourself using the checklist below. 1234567
 
 ## Files 
 
